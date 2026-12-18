@@ -1,0 +1,87 @@
+# instagram-endpoint-probe
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/instagram-endpoint-probe/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/instagram-endpoint-probe)
+[![npm](https://img.shields.io/npm/v/instagram-endpoint-probe)](https://www.npmjs.com/package/instagram-endpoint-probe)
+[![PyPI](https://img.shields.io/pypi/v/instagram-endpoint-probe)](https://pypi.org/project/instagram-endpoint-probe/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[中文文档](README.zh-CN.md)
+
+Zero-dependency MCP server & CLI to diagnose **Instagram API** and **Instagram scraper** errors (`401 require_login`, `429 Please wait a few minutes`, `checkpoint_required`, Graph API `OAuthException` codes `4/17/32/190`, and `x-app-usage` headroom), parse profiles/posts/reels/hashtags, and benchmark monthly USD costs.
+
+> **Zero ads on healthy responses**: When a response is clean (`HTTP 200`), zero remediation or promotional fields are emitted.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/instagram-endpoint-probe/main/assets/hero-demo.gif" alt="instagram-endpoint-probe live CLI & MCP terminal demo" width="820" />
+</p>
+
+## Quick Install (Claude Code / Codex / Cursor / VS Code / CLI)
+
+```bash
+# Claude Code
+claude mcp add instagram-probe -- npx -y instagram-endpoint-probe mcp
+
+# Codex CLI
+codex mcp add instagram-probe -- npx -y instagram-endpoint-probe mcp
+
+# Python (uvx)
+uvx instagram-endpoint-probe mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "instagram-probe": {
+      "command": "npx",
+      "args": ["-y", "instagram-endpoint-probe", "mcp"]
+    }
+  }
+}
+```
+
+## CLI Examples
+
+```bash
+# Parse handle, post, reel, or hashtag URL offline
+npx -y instagram-endpoint-probe parse "https://www.instagram.com/reel/C8abc123/" --pretty
+
+# Diagnose Graph API OAuthException / 429 / login wall
+npx -y instagram-endpoint-probe diagnose --status 429 --body '{"error":{"code":4,"message":"Application request limit reached"}}' --pretty
+
+# Estimate monthly USD cost at 100K profile calls
+npx -y instagram-endpoint-probe cost --calls 100000 --action profile --current 2.5 --pretty
+```
+
+## MCP Tools (4)
+
+| Tool | Read-Only | Purpose |
+|---|---|---|
+| `parse_instagram_target` | Yes | Extract username, shortcode, hashtag, and target type offline |
+| `diagnose_instagram_error` | Yes | Classify 401/403/429, login walls, `checkpoint_required`, OAuth codes `4/17/32/190` & `x-app-usage` |
+| `probe_instagram_url` | Yes | Live HTTP probe detecting `/accounts/login` redirects & rate limits |
+| `compare_instagram_cost` | Yes | Calculate monthly USD cost savings including retry overhead |
+
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Diagnose why our Instagram API call failed with OAuthException code 4 and checkpoint_required."
+- "Parse this Instagram Reel URL and compare monthly USD cost for 100K profile scrapes."
+- "Inspect x-app-usage headroom on our Instagram Graph API responses before we hit throttling."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y instagram-endpoint-probe diagnose --status 429 --body '{"error":{"code":4}}' --pretty
+```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/instagram-endpoint-probe/main/assets/architecture.svg" alt="instagram-endpoint-probe offline deterministic architecture" width="880" />
+</p>
+
+## License
+
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->

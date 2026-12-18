@@ -1,0 +1,59 @@
+{
+  "name": "instagram-endpoint-probe",
+  "version": "0.1.0",
+  "mcpName": "io.github.open-data-benchmarks/instagram-endpoint-probe",
+  "description": "Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost.",
+  "type": "module",
+  "main": "src/probe.js",
+  "bin": {
+    "instagram-endpoint-probe": "bin/instagram-endpoint-probe.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "Dockerfile",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "instagram",
+    "instagram-api",
+    "instagram-scraper",
+    "instagram-graph-api",
+    "reels",
+    "social-media-api",
+    "rate-limit",
+    "oauth-exception",
+    "http-diagnostics",
+    "web-scraping",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "author": "Open Data Benchmarks <datasets@open-data-benchmarks.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/instagram-endpoint-probe.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/instagram-endpoint-probe",
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/instagram-endpoint-probe/issues"
+  }
+}
