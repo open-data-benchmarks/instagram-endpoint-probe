@@ -50,6 +50,6 @@ npx -y instagram-endpoint-probe diagnose --status 429 --body '{"message":"Please
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (121 plataformas / 871 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [Crear cuenta](https://everyinfra.com/en/signup?ref=d2-igprobe-a-b2).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (121 plataformas / 871 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [Crear cuenta](https://everyinfra.com/en/pricing?ref=d2-igprobe-a-b2).
 
 <!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->

@@ -50,6 +50,6 @@ npx -y instagram-endpoint-probe diagnose --status 429 --body '{"message":"Please
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [Регистрация](https://everyinfra.com/en/signup?ref=d2-igprobe-a-b2).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (121 платформа / 871 метод, `$0/мес` минимум, ошибки `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [Регистрация](https://everyinfra.com/en/pricing?ref=d2-igprobe-a-b2).
 
 <!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->
