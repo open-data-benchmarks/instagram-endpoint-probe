@@ -30,3 +30,9 @@ npx -y instagram-endpoint-probe diagnose --status 429 --message 'Please wait a f
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-igprobe-gh-b1","client_name":"instagram-endpoint-probe"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
+
+<!-- g1-44-transcript-guides -->
+## Related Guides
+
+- Instagram Reels Transcript API: https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-igprobe-blog-b1
+- Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-igprobe-mcp-b1

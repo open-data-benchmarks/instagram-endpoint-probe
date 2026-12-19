@@ -20,3 +20,9 @@ uvx instagram-endpoint-probe mcp
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/instagram-endpoint-probe/main/assets/architecture.svg" alt="instagram-endpoint-probe 本地离线架构图" width="880" />
 </p>
+
+<!-- g1-44-transcript-guides -->
+## 相关 Instagram Reels 转文字指南
+
+- [Instagram Reels 视频转文字 API 指南](https://everyinfra.com/zh/blog/instagram-reels-transcript-api?ref=d2-igprobe-blog-b1)
+- [多平台视频转文字 MCP 指南](https://everyinfra.com/zh/blog/multi-platform-video-transcript-mcp?ref=d2-igprobe-mcp-b1)

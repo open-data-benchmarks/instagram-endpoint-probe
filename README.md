@@ -109,3 +109,9 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 MIT
 
 <!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->
+
+<!-- g1-44-transcript-guides -->
+## Related Instagram Reels Transcript & Video Guides
+
+- [Instagram Reels Transcript API Guide](https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-igprobe-blog-b1) — extract Reels captions & transcripts without brittle GraphQL cookies
+- [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-igprobe-mcp-b1)
