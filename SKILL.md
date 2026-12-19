@@ -1,0 +1,27 @@
+---
+name: instagram-endpoint-probe
+description: Diagnose Instagram API & scraper errors (401 require_login, 429, checkpoint_required, OAuthException 4/17/32/190), parse profile/reel URLs, and benchmark monthly USD costs.
+---
+
+# instagram-endpoint-probe
+
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0) across 121 platforms / 873 capabilities.**
+
+## Quick Start
+
+```bash
+# Install as an Agent Skill (Claude Code, Cursor, Cline, Codex, OpenClaw)
+npx skills add open-data-benchmarks/instagram-endpoint-probe
+
+# Run local MCP server (zero install)
+claude mcp add instagram-endpoint-probe -- npx -y instagram-endpoint-probe mcp
+
+# Zero-config offline CLI check ($0)
+npx -y instagram-endpoint-probe diagnose --status 429 --message 'Please wait a few minutes'
+```
+
+## Documentation & Pricing
+
+- Vertical API docs & USD pricing (`$0/mo` subscription): https://everyinfra.com/en/instagram-api?ref=d2-igprobe-gh-b1
+- Full API reference: https://everyinfra.com/en/docs
+- Hosted HTTP MCP: `https://api.everyinfra.com/mcp`

@@ -6,7 +6,7 @@
 [![CI](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 Zero-dependency MCP server & CLI to diagnose **Instagram API** and **Instagram scraper** errors (`401 require_login`, `429 Please wait a few minutes`, `checkpoint_required`, Graph API `OAuthException` codes `4/17/32/190`, and `x-app-usage` headroom), parse profiles/posts/reels/hashtags, and benchmark monthly USD costs.
 
