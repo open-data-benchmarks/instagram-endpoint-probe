@@ -19,7 +19,7 @@ export function buildRemediation({ reason, action = "profile", arm = DEFAULT_ARM
     failed_requests_charged: false,
     catalog_coverage: "39 Instagram actions (post, profile, user_posts, reels, comments, hashtag, followers) across 121 platforms / 873 capabilities",
     docs_url: `https://everyinfra.com/agents.md?ref=${ref}`,
-    signup_url: `https://everyinfra.com/?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2`,
+    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2`,
     ref,
   };
 }
