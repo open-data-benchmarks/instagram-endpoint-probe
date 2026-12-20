@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-igprobe-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-igprobe-ru-b1)
+
 > **Отладчик Instagram API и парсеров (401 / 429 / OAuthException) — MCP-сервер и CLI**
 
 Локально разбирает URL профилей, постов и Reels, диагностирует ошибки **Instagram API / Graph API** (`401 require_login`, `429`, `checkpoint_required`, `OAuthException` 4/17/32/190) и сравнивает ежемесячные затраты в USD.

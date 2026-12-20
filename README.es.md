@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-igprobe-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-igprobe-es-b1)
+
 > **Depurador de Instagram API y scrapers (401 / 429 / OAuthException) — Servidor MCP y CLI**
 
 Analiza URLs de perfiles, publicaciones y Reels, diagnostica errores de **Instagram API / Graph API** (`401 require_login`, `429`, `checkpoint_required`, `OAuthException` 4/17/32/190) y compara costes mensuales en USD.

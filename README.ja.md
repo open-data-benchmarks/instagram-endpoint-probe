@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-igprobe-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-igprobe-ja-b1)
+
 > **Instagram API / スクレイパー障害診断（401 / 429 / OAuthException）＆URL 解析 MCP サーバー & CLI**
 
 **Instagram API / スクレイパー** の `401 require_login`、`429`、`checkpoint_required`、Graph API `OAuthException`（4 / 17 / 32 / 190）をオフライン解析。プロフィール・Reel・投稿ショートコードの抽出と USD コスト監査を 1 ツールで完結します。
