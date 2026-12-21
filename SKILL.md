@@ -5,7 +5,7 @@ description: Diagnose Instagram API & scraper errors (401 require_login, 429, ch
 
 # instagram-endpoint-probe
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 138 platforms / 1,134 capabilities.**
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go) across 138 platforms / 1,142 capabilities.**
 
 ## Quick Start
 
