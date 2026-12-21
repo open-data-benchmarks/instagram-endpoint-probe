@@ -16,7 +16,8 @@
     "LICENSE",
     "README.md",
     "README.zh-CN.md",
-    "SECURITY.md"
+    "SECURITY.md",
+    "server.json"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs"
