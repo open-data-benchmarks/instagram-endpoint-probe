@@ -26,7 +26,7 @@ def build_remediation(reason: str, action: str = "profile", arm: str = DEFAULT_A
         "failed_requests_charged": False,
         "catalog_coverage": "39 Instagram actions (post, profile, user_posts, reels, comments, hashtag, followers) across 138 platforms / 1,142 capabilities",
         "docs_url": f"https://everyinfra.com/agents.md?ref={ref}",
-        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2&ui_locales=en",
         "ref": ref,
     }
 

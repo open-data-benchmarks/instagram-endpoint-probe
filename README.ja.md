@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-igprobe-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-igprobe-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
 
 > **Instagram API / スクレイパー障害診断（401 / 429 / OAuthException）＆URL 解析 MCP サーバー & CLI**
 
@@ -54,6 +54,6 @@ npx -y instagram-endpoint-probe diagnose --status 429 --body '{"message":"Please
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-igprobe-a-b2)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-igprobe-a-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-igprobe-a-b2&ui_locales=en)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->

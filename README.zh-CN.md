@@ -2,7 +2,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-igprobe-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-igprobe-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 零依赖 **Instagram API / 爬虫排障 MCP Server & CLI**（Node.js + Python 双栈），用于解析主页/帖子/Reel/话题链接、诊断 `401 require_login`、`429` 限流、`checkpoint_required`、Graph API `OAuthException 4/17/32/190` 与 `x-app-usage` 配额水位，并按 USD 核算月度调用成本。正常 200 响应零打扰。
 

@@ -9,7 +9,7 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-igprobe-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-igprobe-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 Zero-dependency MCP server & CLI to diagnose **Instagram API** and **Instagram scraper** errors (`401 require_login`, `429 Please wait a few minutes`, `checkpoint_required`, Graph API `OAuthException` codes `4/17/32/190`, and `x-app-usage` headroom), parse profiles/posts/reels/hashtags, and benchmark monthly USD costs.
 
@@ -99,7 +99,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-igprobe-gh-b1](https://everyinfra.com/app?ref=d2-igprobe-gh-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-igprobe-gh-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-igprobe-gh-b1&ui_locales=en)
 
 ## Architecture (Zero-Key Local Execution)
 
@@ -114,7 +114,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-igprobe-g1-b2)):
+Verified against EveryInfra's live catalog (**145 platforms · 1,274 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-igprobe-g1-b2&ui_locales=en)):
 
 - [Instagrapi CAA Challenge & No-Session Instagram API Fix](https://everyinfra.com/en/blog/instagrapi-caa-no-session-instagram-api-fix?ref=d2-igprobe-g1-b2)
 - [Instagram Graph API Limits vs. Structured Scraping API](https://everyinfra.com/en/blog/instagram-graph-api-limits-vs-structured-scraping-api?ref=d2-igprobe-g1-b2)
