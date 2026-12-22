@@ -111,6 +111,15 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 MIT
 
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-igprobe-g1-b2)):
+
+- [Instagrapi CAA Challenge & No-Session Instagram API Fix](https://everyinfra.com/en/blog/instagrapi-caa-no-session-instagram-api-fix?ref=d2-igprobe-g1-b2)
+- [Instagram Graph API Limits vs. Structured Scraping API](https://everyinfra.com/en/blog/instagram-graph-api-limits-vs-structured-scraping-api?ref=d2-igprobe-g1-b2)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
+
 <!-- mcp-name: io.github.open-data-benchmarks/instagram-endpoint-probe -->
 
 <!-- g1-44-transcript-guides -->
