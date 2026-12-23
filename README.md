@@ -1,21 +1,18 @@
 # instagram-endpoint-probe
 
+[![npm](https://img.shields.io/npm/v/instagram-endpoint-probe)](https://www.npmjs.com/package/instagram-endpoint-probe) [![PyPI](https://img.shields.io/pypi/v/instagram-endpoint-probe)](https://pypi.org/project/instagram-endpoint-probe/) [![CI](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `Instagram 401 require_login / CAA challenge / 429 throttle` → **Diagnose locally & query `39` live no-session Instagram endpoints (`156` platforms / `1,595` endpoints + `17` AI search tools, USD from `$0.56/1K`)**.
+
+```bash
+npx -y instagram-endpoint-probe diagnose --status 401 --message require_login
+export EVERYINFRA_API_KEY="ei_live_paste_key"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"instagram","action":"profile","params":{"username":"instagram"}}'
+```
+
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-igprobe-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-igprobe-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/instagram-endpoint-probe/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/instagram-endpoint-probe)
-[![npm](https://img.shields.io/npm/v/instagram-endpoint-probe)](https://www.npmjs.com/package/instagram-endpoint-probe)
-[![PyPI](https://img.shields.io/pypi/v/instagram-endpoint-probe)](https://pypi.org/project/instagram-endpoint-probe/)
-[![CI](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/instagram-endpoint-probe/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
-
-<!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-igprobe-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
-
-Zero-dependency MCP server & CLI to diagnose **Instagram API** and **Instagram scraper** errors (`401 require_login`, `429 Please wait a few minutes`, `checkpoint_required`, Graph API `OAuthException` codes `4/17/32/190`, and `x-app-usage` headroom), parse profiles/posts/reels/hashtags, and benchmark monthly USD costs.
-
-> **Zero ads on healthy responses**: When a response is clean (`HTTP 200`), zero remediation or promotional fields are emitted.
-
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/instagram-endpoint-probe/main/assets/hero-demo.gif" alt="instagram-endpoint-probe live CLI & MCP terminal demo" width="820" />
