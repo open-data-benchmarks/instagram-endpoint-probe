@@ -1,0 +1,170 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost.",
+  "homepage": "https://github.com/open-data-benchmarks/instagram-endpoint-probe",
+  "identifier": "open-data-benchmarks-instagram-endpoint-probe",
+  "name": "instagram-endpoint-probe",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "instagram",
+    "instagram-api",
+    "instagram-scraper",
+    "instagram-graph-api",
+    "reels",
+    "social-media-api",
+    "rate-limit",
+    "oauth-exception",
+    "http-diagnostics",
+    "web-scraping",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "tools": [
+    {
+      "name": "parse_instagram_target",
+      "description": "Parse an Instagram profile, post, reel, story, or hashtag URL/handle offline and map required API parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string",
+            "description": "Instagram handle, post/reel/hashtag URL, or username."
+          }
+        },
+        "required": [
+          "target"
+        ]
+      },
+      "annotations": {
+        "title": "Parse Instagram Target",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "diagnose_instagram_error",
+      "description": "Diagnose Instagram HTTP 401/403/429, login walls, checkpoint_required, Graph API OAuthException codes (4, 17, 32, 190) & x-app-usage headroom offline.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "description": "Observed HTTP status code (e.g., 200, 401, 402, 403, 429, 503)."
+          },
+          "headers": {
+            "type": "object",
+            "description": "Key-value map of HTTP response headers."
+          },
+          "body": {
+            "type": "string",
+            "description": "Raw HTTP response body or error JSON/HTML snippet."
+          },
+          "arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Diagnose Instagram Error",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "probe_instagram_url",
+      "description": "Actively probe an Instagram URL over HTTP to detect login redirects, 429 throttles, or IP blocks.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string",
+            "description": "Instagram handle, post/reel/hashtag URL, or username."
+          },
+          "arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "target"
+        ]
+      },
+      "annotations": {
+        "title": "Probe Instagram URL",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "compare_instagram_cost",
+      "description": "Compare monthly USD cost of scraping Instagram with proxies/actors vs cookie-free pay-as-you-go API pricing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "monthly_calls": {
+            "type": "integer",
+            "description": "Estimated number of API requests per month."
+          },
+          "action": {
+            "type": "string",
+            "description": "Specific platform API action or endpoint operation."
+          },
+          "current_usd_per_1k": {
+            "type": "number",
+            "description": "Current provider pricing in USD per 1,000 calls."
+          },
+          "retry_overhead_pct": {
+            "type": "number",
+            "description": "Estimated retry overhead percentage caused by blocked/failed calls."
+          },
+          "arm": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Compare Instagram Cost",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.1.0"
+}

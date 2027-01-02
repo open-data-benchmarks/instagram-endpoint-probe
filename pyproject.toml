@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instagram-endpoint-probe"
+version = "0.1.0"
+description = "Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Open Data Benchmarks", email = "datasets@open-data-benchmarks.org" }]
+keywords = ["mcp", "instagram", "instagram-api", "instagram-scraper", "reels", "diagnostics", "web-scraping", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+instagram-endpoint-probe = "instagram_endpoint_probe.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/instagram-endpoint-probe"
+Repository = "https://github.com/open-data-benchmarks/instagram-endpoint-probe"
+
+[tool.setuptools.packages.find]
+include = ["instagram_endpoint_probe*"]

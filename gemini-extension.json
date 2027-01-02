@@ -1,0 +1,16 @@
+{
+  "name": "instagram-endpoint-probe",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server & CLI to probe Instagram API/GraphQL endpoints, parse reels/posts/profiles, diagnose 401/429/OAuthException errors & compare USD cost.",
+  "mcpServers": {
+    "instagram-endpoint-probe": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/instagram-endpoint-probe.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
